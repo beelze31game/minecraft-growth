@@ -1,12 +1,14 @@
-# 🌱 BLOCKGROWTH 2.0
+# 🌱 BLOCKGROWTH 3.0
 
-Simulateur de croissance Minecraft gratuit.
+Simulateur de croissance Minecraft / Minecraft growth simulator / محاكي نمو ماينكرافت
 
-## Comment jouer ?
-1. Choisis un mob parmi les 21 disponibles.
-2. Choisis sa nourriture et sa quantité.
-3. Consulte le temps restant et lance le compte à rebours.
+Choisis un mob, sa nourriture et la quantité pour estimer le temps restant.
 
-Les résultats sont des estimations. Les mobs doivent rester chargés dans le jeu.
+- 21 mobs
+- Illustrations des aliments (connexion Internet, emoji de secours)
+- Français, English, العربية
+- Langue mémorisée et interface arabe RTL
 
-Créé pour la communauté Minecraft. Projet non officiel.
+[Ouvrir le simulateur](https://beelze31game.github.io/minecraft-growth/)
+
+Projet communautaire non officiel. Résultats estimatifs.
